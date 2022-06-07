@@ -17,7 +17,7 @@ sdkmanager "build-tools;30.0.3" "platform-tools" "emulator" "system-images;andro
 sdkmanager --list_installed
 ```
 
-### Create AVD
+## Create AVD
 
 ```bash
 avdmanager create avd -n "Pixel_4A" -d "pixel_4a" -k "system-images;android-30;google_apis;arm64-v8a"
@@ -26,7 +26,7 @@ avdmanager create avd -n "Pixel_4A" -d "pixel_4a" -k "system-images;android-30;g
 emulator -list-avds
 ```
 
-### Start an Emulator
+## Start an Emulator
 
 ```bash
 emulator -avd Pixel_4A
